@@ -1,0 +1,45 @@
+# fastapi
+# uvicorn[standard]
+# sqlalchemy
+# asyncpg
+# python-dotenv
+# passlib[bcrypt]
+# bcrypt
+# python-jose[cryptography]
+# python-multipart
+# alembic
+
+# Core Framework
+# ======================
+#  pip install -r requirements.txt |=> after update
+# =====================
+# Core Framework
+fastapi
+uvicorn[standard]
+
+# Database
+sqlalchemy
+asyncpg
+alembic
+
+# Authentication & Security
+passlib[bcrypt]
+bcrypt
+python-jose[cryptography]
+PyJWT
+
+# Utilities
+python-dotenv
+python-multipart
+pydantic
+
+# Cloud Storage
+cloudinary
+
+# Data Validation (Optional)
+email-validator
+
+# Development (Optional)
+pytest
+pytest-asyncio
+httpx

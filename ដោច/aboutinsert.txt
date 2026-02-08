@@ -1,0 +1,44 @@
+sometime show eeror it mybe from database define type unipe | not flutter and backend
+
+SQLAlchemy (or Alembic migration) auto-created a unique index for username. |=> 
+SQLAlchemy (or Alembic migration) auto-created a unique index for username.  |=> 
+
+========================================>
+check unique username {
+      SELECT
+    indexname, indexdef
+FROM
+    pg_indexes
+WHERE
+    tablename = 'users';
+
+}
+updatechange {
+      ALTER TABLE "user" DROP CONSTRAINT ix_users_username;
+      or
+      DROP INDEX IF EXISTS ix_users_username;
+}
+
+============also install =============================|
+
+pip install alembic |=> migration
+alembic init alembic  |=| set database in alembic.init |=> it have two one sqlalchemy and sqlalchemyasyncpg(for asynchronously support)
+
+==============also go to change env.py for support asynchronously =======================>
+
+after run |=>
+{
+alembic revision --autogenerate -m "Allow duplicate usernames" |=>
+alembic upgrade head                                           =>
+}
+
+
+===========================offline mode ===================================================
+
+alembic upgrade head --sql > migration.sql
+alembic upgrade head
+
+
+===========================Rollback========================================================
+alembic downgrade -1  |=> Undo the last migration:
+alembic downgrade base |=> Go back to base:

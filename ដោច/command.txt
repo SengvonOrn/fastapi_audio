@@ -1,0 +1,46 @@
+# Create project folder
+mkdir fastapi_project
+cd fastapi_project
+
+# Create virtual environment
+python -m venv venv
+
+# Activate environment
+# Windows
+venv\Scripts\activate
+# macOS/Linux
+source venv/bin/activate
+
+
+pip install fastapi uvicorn[standard] or pip install fastapi[all] uvicorn python-dotenv sqlalchemy
+{
+fastapi → main framework
+uvicorn[standard] → ASGI server with performance optimizations
+}
+
+pip install sqlalchemy asyncpg alembic psycopg2-binary
+{
+sqlalchemy → ORM
+asyncpg → async Postgres driver
+alembic → migrations
+psycopg2-binary → sync Postgres driver (optional for scripts)
+}
+pip install passlib[bcrypt] python-jose[cryptography] email-validator python-multipart
+{
+passlib[bcrypt] → password hashing
+python-jose[cryptography] → JWT authentication
+email-validator → validate email format
+python-multipart → handle file uploads
+}
+
+=======optional=============================>
+pip install python-dotenv  # manage .env configs
+pip install pytest httpx pytest-asyncio  # testing
+pip install pydantic[email]  # for stricter email validation
+
+=====================Optional: Install frontend dev packages (if full stack)==================<>
+pip install jinja2 fastapi-users[sqlalchemy]
+{
+jinja2 → server-side templates
+fastapi-users → ready-made user management      
+}

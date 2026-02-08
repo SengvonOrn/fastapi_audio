@@ -1,0 +1,29 @@
+
+
+python create_tables.py |=> for create new table
+
+
+----------------------------
+
+alembic init alembic  |=> 
+
+alembic revision --autogenerate -m "create users, songs, favorites"  |=> Generate a new migration (autogenerate tables from your models)
+
+alembic upgrade head   |=> alembic upgrade head
+
+
+alembic current  |=> alembic current
+
+
+Whenever you change models {
+alembic revision --autogenerate -m "describe change"
+alembic upgrade head
+
+}
+
+
+alembic stamp head |=> If database already has tables and Alembic is behind (Marks the database as up-to-date without running migrations.) 
+
+
+alembic revision -m "change datatype of song_name"  |=> change datatype
+alembic upgrade head

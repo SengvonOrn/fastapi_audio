@@ -1,0 +1,24 @@
+# FastAPI Core
+fastapi                # Main framework to build API endpoints
+uvicorn[standard]      # ASGI server to run FastAPI asynchronously
+
+# Database & ORM
+sqlalchemy             # ORM for database modeling & queries
+asyncpg                # Async PostgreSQL driver
+alembic                # Database migrations
+
+# Password Hashing & Security
+passlib[bcrypt]        # Password hashing & verification (bcrypt)
+python-jose[cryptography]  # JWT token creation/verification for authentication
+
+# Data Validation
+pydantic               # Request/response validation (already included via FastAPI)
+email-validator        # Email validation used by Pydantic's EmailStr
+
+# File Uploads (Optional)
+python-multipart       # Parse multipart/form-data for file uploads
+
+# Testing & Development Tools (Optional)
+pytest                 # Unit testing framework
+httpx                  # Async HTTP client for testing API endpoints
+pytest-asyncio         # Async support for pytest
